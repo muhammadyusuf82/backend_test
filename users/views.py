@@ -19,3 +19,7 @@ class RegisterView(generics.CreateAPIView):
 class UserListView(generics.ListAPIView):
     queryset=User.objects.all()
     serializer_class=UserSerializer
+
+class UserDetailView(generics.RetrieveUpdateDestroyAPIView):
+    queryset=User.objects.all()
+    serializer_class=UserSerializer
